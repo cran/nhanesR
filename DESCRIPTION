@@ -1,7 +1,7 @@
 Package: nhanesR
 Type: Package
 Title: Download, Parse, and Analyze NHANES Data with Mortality Linkage
-Version: 0.1.5
+Version: 0.1.6
 Authors@R: person("David", "Winsemius", email = "dwinsemius@comcast.net",
     role = c("aut", "cre"))
 Description: Provides tools for downloading and organizing National Health and
@@ -27,8 +27,8 @@ URL: https://dwinsemius.github.io/nhanesR/,
 BugReports: https://github.com/dwinsemius/nhanesR/issues
 Config/roxygen2/version: 8.0.0
 NeedsCompilation: no
-Packaged: 2026-07-08 16:44:48 UTC; dwinsemius
+Packaged: 2026-08-24 20:04:17 UTC; dwinsemius
 Author: David Winsemius [aut, cre]
 Maintainer: David Winsemius <dwinsemius@comcast.net>
 Repository: CRAN
-Date/Publication: 2026-07-17 13:10:02 UTC
+Date/Publication: 2026-08-25 11:00:37 UTC

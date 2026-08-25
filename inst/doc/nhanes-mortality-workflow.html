@@ -426,8 +426,8 @@ are repeated in each new R session. To keep a persistent cache, set
 <div class="sourceCode" id="cb3"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb3-1"><a href="#cb3-1" tabindex="-1"></a><span class="co"># View current cache location</span></span>
 <span id="cb3-2"><a href="#cb3-2" tabindex="-1"></a><span class="fu">nhanes_cache_dir</span>()</span>
 <span id="cb3-3"><a href="#cb3-3" tabindex="-1"></a></span>
-<span id="cb3-4"><a href="#cb3-4" tabindex="-1"></a><span class="co"># Opt in to a persistent home-directory cache for this session</span></span>
-<span id="cb3-5"><a href="#cb3-5" tabindex="-1"></a><span class="fu">nhanes_cache_dir</span>(<span class="st">&quot;~/my_nhanes_cache&quot;</span>)</span>
+<span id="cb3-4"><a href="#cb3-4" tabindex="-1"></a><span class="co"># Set a custom session-local cache path (CRAN-safe)</span></span>
+<span id="cb3-5"><a href="#cb3-5" tabindex="-1"></a><span class="fu">nhanes_cache_dir</span>(<span class="fu">file.path</span>(<span class="fu">tempdir</span>(), <span class="st">&quot;my_nhanes_cache&quot;</span>))</span>
 <span id="cb3-6"><a href="#cb3-6" tabindex="-1"></a></span>
 <span id="cb3-7"><a href="#cb3-7" tabindex="-1"></a><span class="co"># Suppress download messages for this session</span></span>
 <span id="cb3-8"><a href="#cb3-8" tabindex="-1"></a><span class="fu">options</span>(<span class="at">nhanesR.verbose =</span> <span class="cn">FALSE</span>)</span></code></pre></div>

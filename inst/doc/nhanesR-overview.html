@@ -445,7 +445,7 @@ settings across sessions:</p>
 <div id="checking-and-changing-settings-interactively" class="section level3">
 <h3>Checking and changing settings interactively</h3>
 <div class="sourceCode" id="cb3"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb3-1"><a href="#cb3-1" tabindex="-1"></a><span class="fu">nhanes_cache_dir</span>()                        <span class="co"># view current cache path (tempdir-based by default)</span></span>
-<span id="cb3-2"><a href="#cb3-2" tabindex="-1"></a><span class="fu">nhanes_cache_dir</span>(<span class="st">&quot;~/my_nhanes_cache&quot;</span>)    <span class="co"># opt in to a persistent home-directory cache</span></span>
+<span id="cb3-2"><a href="#cb3-2" tabindex="-1"></a><span class="fu">nhanes_cache_dir</span>(<span class="fu">file.path</span>(<span class="fu">tempdir</span>(), <span class="st">&quot;my_nhanes_cache&quot;</span>))  <span class="co"># custom session-local cache path</span></span>
 <span id="cb3-3"><a href="#cb3-3" tabindex="-1"></a><span class="fu">options</span>(<span class="at">nhanesR.verbose =</span> <span class="cn">FALSE</span>)     <span class="co"># suppress messages for this session</span></span></code></pre></div>
 <hr />
 </div>
